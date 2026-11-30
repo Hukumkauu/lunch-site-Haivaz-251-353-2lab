@@ -1,4 +1,4 @@
-/* Лабораторная работа 8. Хайваз Никита, группа 251-353 */
+/* Лабораторная работа 9. Хайваз Никита, группа 251-353 */
 .dishes {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -308,6 +308,166 @@ legend {
         font-size: 20px;
     }
 
+.orders-empty {
+    font-size: 20px;
+}
+
+.orders-wrapper {
+    overflow-x: auto;
+}
+
+.orders-table {
+    background-color: white;
+    font-size: 16px;
+}
+
+    .orders-table td {
+        vertical-align: top;
+    }
+
+.order-actions {
+    white-space: nowrap;
+}
+
+.order-action {
+    display: block;
+    width: 100%;
+    margin-bottom: 6px;
+    padding: 6px 12px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    background-color: white;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+    .order-action:hover {
+        border-color: tomato;
+        background-color: tomato;
+        color: white;
+    }
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.modal-box {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 560px;
+    max-height: 100%;
+    border-radius: 20px;
+    background-color: white;
+}
+
+.modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 25px;
+    border-bottom: 1px solid #dddddd;
+}
+
+    .modal-header h2 {
+        margin: 0;
+        font-size: 24px;
+    }
+
+.modal-close {
+    border: none;
+    background: none;
+    font-size: 32px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+    .modal-close:hover {
+        color: tomato;
+    }
+
+.modal-content {
+    margin: 0;
+    padding: 20px 25px;
+    overflow-y: auto;
+    font-size: 16px;
+}
+
+.modal-subtitle {
+    margin: 20px 0 10px 0;
+    font-size: 18px;
+}
+
+.modal-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 8px;
+}
+
+.modal-label {
+    flex: 0 0 170px;
+    color: gray;
+}
+
+.modal-field {
+    margin-bottom: 15px;
+}
+
+    .modal-field label {
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    .modal-field input,
+    .modal-field textarea {
+        width: 100%;
+        padding: 8px 10px;
+        border: 1px solid #333333;
+        font-family: 'Roboto', sans-serif;
+        font-size: 16px;
+    }
+
+    .modal-field textarea {
+        height: 80px;
+        resize: vertical;
+    }
+
+.modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 15px 25px;
+    border-top: 1px solid #dddddd;
+}
+
+.modal-button {
+    padding: 10px 25px;
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: white;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+    .modal-button.primary,
+    .modal-button:hover {
+        border-color: tomato;
+        background-color: tomato;
+        color: white;
+    }
+
 .combos-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -415,6 +575,15 @@ legend {
 }
 
 @media (max-width: 600px) {
+    .modal-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .modal-label {
+        flex-basis: auto;
+    }
+
     .checkout-panel {
         flex-direction: column;
         text-align: center;
