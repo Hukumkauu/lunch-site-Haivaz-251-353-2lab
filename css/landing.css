@@ -1,0 +1,50 @@
+/* Лабораторная работа 10. Хайваз Никита, группа 251-353 */
+/* Свои стили лендинга: то, что нельзя сделать классами Bootstrap */
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #333333;
+}
+
+/* Акцентный цвет сайта - tomato */
+.btn-accent {
+    border-color: tomato;
+    background-color: tomato;
+    color: white;
+}
+
+    .btn-accent:hover,
+    .btn-accent:focus {
+        border-color: #e5533a;
+        background-color: #e5533a;
+        color: white;
+    }
+
+.link-accent {
+    color: tomato;
+    text-decoration: none;
+}
+
+    .link-accent:hover {
+        text-decoration: underline;
+    }
+
+.nav-link:hover {
+    color: tomato;
+}
+
+.hero-image {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+}
+
+.feature-icon {
+    width: 64px;
+    height: 64px;
+}
+
+.cta {
+    background-color: tomato;
+    color: white;
+}
